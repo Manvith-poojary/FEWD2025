@@ -1,0 +1,38 @@
+header{
+    background-color: #333;
+    color:#fff;
+   height: 100px;
+}
+h1{text-align: center;
+
+}
+img{
+    float:left;
+    width: 100px;
+}
+table{
+    height:auto;
+    background-color:  lightslategray;
+    width: 50%;
+    text-align:center;
+}
+footer{
+    background-color: #333;
+    color:black;
+   height: 100px;
+    position:absolute;
+    bottom:0;
+    width: 100%;
+    text-align: center;
+}
+body{
+    background-color: silver;
+    margin: 0;
+    padding: 0;
+}
+
+.mid {
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
